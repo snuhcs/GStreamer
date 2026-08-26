@@ -26,6 +26,13 @@ enum RendererMode: String, CaseIterable, Identifiable {
     case baseline = "Standard Gaussian Splatting"
     case halfFused = "GStreamer"
     var id: Self { self }
+
+    var version: String {
+        switch self {
+        case .baseline: return "v2024.10.30"
+        case .halfFused: return "v2026.08.26"
+        }
+    }
 }
 
 enum AppScreen {
@@ -178,17 +185,6 @@ struct SelectionScreen: View {
     @ObservedObject var manager: BenchmarkManager
 
     var body: some View {
-        ZStack(alignment: .bottomTrailing) {
-            selectionContent
-            Text("v2026.08.26")
-                .font(.caption2)
-                .foregroundStyle(.secondary)
-                .padding(.trailing, 16)
-                .padding(.bottom, 8)
-        }
-    }
-
-    private var selectionContent: some View {
         VStack(spacing: 24) {
             Spacer()
 
@@ -226,8 +222,13 @@ struct RenderingScreen: View {
                 .ignoresSafeArea()
 
             VStack(spacing: 4) {
-                Text(manager.selectedMode.rawValue)
-                    .font(.headline)
+                HStack(alignment: .firstTextBaseline, spacing: 6) {
+                    Text(manager.selectedMode.rawValue)
+                        .font(.headline)
+                    Text(manager.selectedMode.version)
+                        .font(.caption)
+                        .foregroundStyle(.secondary)
+                }
                 Text(manager.warmupRemaining > 0
                      ? "Warming up…"
                      : "Frame \(min(manager.frameFPS.count + 1, BenchmarkManager.frameTarget)) / \(BenchmarkManager.frameTarget)")
@@ -246,9 +247,14 @@ struct ResultsScreen: View {
 
     var body: some View {
         VStack(spacing: 10) {
-            Text(manager.selectedMode.rawValue)
-                .font(.headline)
-                .padding(.top, 4)
+            HStack(alignment: .firstTextBaseline, spacing: 6) {
+                Text(manager.selectedMode.rawValue)
+                    .font(.headline)
+                Text(manager.selectedMode.version)
+                    .font(.caption)
+                    .foregroundStyle(.secondary)
+            }
+            .padding(.top, 4)
 
             HStack {
                 Text("Average FPS")
