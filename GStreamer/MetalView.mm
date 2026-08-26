@@ -17,6 +17,13 @@
     CATextLayer* _fpsLayer;
     CFTimeInterval _fpsWindowStart;
     NSUInteger _fpsFrameCount;
+    CFTimeInterval _lastPresentedFrameTime;
+}
+
+- (void)resetFrameTiming {
+    _lastPresentedFrameTime = 0;
+    _fpsWindowStart = 0;
+    _fpsFrameCount = 0;
 }
 
 - (instancetype)initWithFrame:(CGRect)frame {
@@ -43,6 +50,12 @@
 
     if (now - start >= 0.002) {
         _fpsFrameCount++;
+        if (self.onFramePresented) {
+            if (_lastPresentedFrameTime > 0) {
+                self.onFramePresented(now - _lastPresentedFrameTime);
+            }
+            _lastPresentedFrameTime = now;
+        }
     }
 
     if (_fpsWindowStart <= 0) {

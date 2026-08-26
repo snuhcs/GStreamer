@@ -19,6 +19,15 @@ typedef UIGestureRecognizer InputEvent;
 #endif
 
 @interface MetalView : MTKView
+
+// Benchmark hook: called once per presented frame with the interval (seconds)
+// since the previous presented frame. Skipped draws (no free drawable) are not
+// reported, but their time is included in the interval, so 1/interval matches
+// the true presentation rate. The first frame after resetFrameTiming only
+// establishes the reference timestamp and does not fire the callback.
+@property (nonatomic, copy) void (^onFramePresented)(double frameInterval);
+- (void)resetFrameTiming;
+
 #if TARGET_OS_OSX
 
 @property (nonatomic, copy) void (^onKeyUpCallback)(InputEvent *);
