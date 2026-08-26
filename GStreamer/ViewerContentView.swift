@@ -178,6 +178,17 @@ struct SelectionScreen: View {
     @ObservedObject var manager: BenchmarkManager
 
     var body: some View {
+        ZStack(alignment: .bottomTrailing) {
+            selectionContent
+            Text("v2026.08.26")
+                .font(.caption2)
+                .foregroundStyle(.secondary)
+                .padding(.trailing, 16)
+                .padding(.bottom, 8)
+        }
+    }
+
+    private var selectionContent: some View {
         VStack(spacing: 24) {
             Spacer()
 
