@@ -1,0 +1,587 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 46;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		245DB418DCA8D8C178DF0772 /* gsdata in Resources */ = {isa = PBXBuildFile; fileRef = 9F3E3EB59AE67BD82A33C6A1 /* gsdata */; };
+		2F4C55F455586B4753920888 /* GrootRahtHandler.cpp in Sources */ = {isa = PBXBuildFile; fileRef = ACE09300C922A724C27FDC1B /* GrootRahtHandler.cpp */; };
+		375EF4ACEB3B0C7804C05A36 /* fixedpoint.cpp in Sources */ = {isa = PBXBuildFile; fileRef = B8103267AB4B0EBBB7C3F49E /* fixedpoint.cpp */; };
+		437B743C00A0C8E2F412C574 /* BaseRenderer.mm in Sources */ = {isa = PBXBuildFile; fileRef = B2408EE7F3F0CB884169981B /* BaseRenderer.mm */; };
+		43C68C0ECA70D5D6BCFFF9A0 /* OCLRadixSort_Metal.metal in Sources */ = {isa = PBXBuildFile; fileRef = AF30231B43A22C005CE51DFA /* OCLRadixSort_Metal.metal */; };
+		4A8DE29910CAC47C6B8600E7 /* Rasterizer.mm in Sources */ = {isa = PBXBuildFile; fileRef = 3EE53C930377400D688EB4B9 /* Rasterizer.mm */; };
+		4C115697CB0766C2D19B1534 /* GaussianScene.cpp in Sources */ = {isa = PBXBuildFile; fileRef = B073B403DCED04031C4D7358 /* GaussianScene.cpp */; };
+		5370F85F29E2DD16B496F1E0 /* SpaceTimeSortedTileHalfRenderer.mm in Sources */ = {isa = PBXBuildFile; fileRef = FB4858316ADED8BC86C88E9A /* SpaceTimeSortedTileHalfRenderer.mm */; };
+		5C076BB3679C58CC330ED89F /* RlgrHandler.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 9436428A63B992ED47F378AC /* RlgrHandler.cpp */; };
+		61059771D4143C47B4FC949B /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = D7C72699274452C60B9BB294 /* Assets.xcassets */; };
+		69606A969CE63DD3AE0B4703 /* SortedTileRenderer.mm in Sources */ = {isa = PBXBuildFile; fileRef = 016C1958569E0C5C5AAEC8FD /* SortedTileRenderer.mm */; };
+		6C8DC6D8967AAF1ABF5B005C /* MetalView.mm in Sources */ = {isa = PBXBuildFile; fileRef = CDF68794C2487D5028CB0441 /* MetalView.mm */; };
+		6E2DECD01F7DCAD2140F3530 /* SpaceTimeTileRenderer.mm in Sources */ = {isa = PBXBuildFile; fileRef = F2B46A7C179F2C8023449128 /* SpaceTimeTileRenderer.mm */; };
+		707A54CF391F1C3E802669BA /* GaussianModel.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 82056184B26E58D42AA5BA95 /* GaussianModel.cpp */; };
+		7302160794E5F0A6F8363BB4 /* RahtDecoder.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 176B528DDC21B1EFE39377DB /* RahtDecoder.cpp */; };
+		740B0782AAAE9CA89226BC2B /* SpaceTimeSortedTileRenderer.mm in Sources */ = {isa = PBXBuildFile; fileRef = F4B08B298489944F92FEBD57 /* SpaceTimeSortedTileRenderer.mm */; };
+		78F4ED74BD95614B8E2CD8D6 /* haar3D.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 14FE92DD8E927556DA6B79CD /* haar3D.cpp */; };
+		8363C1F9452531EFB02871DD /* MetalContext.mm in Sources */ = {isa = PBXBuildFile; fileRef = 7E819BE0EF48D44F148FDBFA /* MetalContext.mm */; };
+		8A83E1BCDADF5A49F025D58E /* GrootDecoder.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 031E50E79124001201E404FA /* GrootDecoder.cpp */; };
+		8ABB7133B177825F8359C63C /* Preview Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 877629455D9BF564AEFDB440 /* Preview Assets.xcassets */; };
+		B9A75EE999FFD01694D79D32 /* coreml_mlmodel.mlmodel in Sources */ = {isa = PBXBuildFile; fileRef = 1A6C46E55B8115DD80B710DC /* coreml_mlmodel.mlmodel */; };
+		C7A080D1D30F4F11042C3E09 /* Shaders.metal in Sources */ = {isa = PBXBuildFile; fileRef = E701B8970F9E51E440AE9FA7 /* Shaders.metal */; };
+		D63B5B3EA49CA59CE1EB6334 /* SpaceTimeGaussianScene.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 59E5B5A69D48CCF944E9BB64 /* SpaceTimeGaussianScene.cpp */; };
+		D9090459B939C669F1CD1D74 /* SpaceTimeSortedTileHalfFusedRenderer.mm in Sources */ = {isa = PBXBuildFile; fileRef = 751575362846870329AE8463 /* SpaceTimeSortedTileHalfFusedRenderer.mm */; };
+		DC773493C41E7C44820E2787 /* SpaceTimeSortedTileFusedRenderer.mm in Sources */ = {isa = PBXBuildFile; fileRef = 210CDB15FC088F81B06B780D /* SpaceTimeSortedTileFusedRenderer.mm */; };
+		E082E530B2D8AF8762E613E4 /* ViewerContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1F5ED78020B34B662AC38F04 /* ViewerContentView.swift */; };
+		E32AAE3C6A45BC4C5298211E /* GaussianViewerApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0F808DBD4E7ACAC64723E1E1 /* GaussianViewerApp.swift */; };
+		E8DC4115161EC93222B90E34 /* Camera.mm in Sources */ = {isa = PBXBuildFile; fileRef = 06245977AADE3793CC8A0C84 /* Camera.mm */; };
+		EB7AA848ACF5587461D75D7D /* TileRenderer.mm in Sources */ = {isa = PBXBuildFile; fileRef = A0D3F6CA8BA49BD2B47B4C14 /* TileRenderer.mm */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		016C1958569E0C5C5AAEC8FD /* SortedTileRenderer.mm */ = {isa = PBXFileReference; includeInIndex = 1; path = SortedTileRenderer.mm; sourceTree = "<group>"; };
+		031E50E79124001201E404FA /* GrootDecoder.cpp */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.cpp.cpp; path = GrootDecoder.cpp; sourceTree = "<group>"; };
+		0515A271D347C708ECFD25F0 /* Rasterizer.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = Rasterizer.h; sourceTree = "<group>"; };
+		06245977AADE3793CC8A0C84 /* Camera.mm */ = {isa = PBXFileReference; includeInIndex = 1; path = Camera.mm; sourceTree = "<group>"; };
+		0941CFF02BEEFAD4685CBFE4 /* SpaceTimeSortedTileHalfFusedRenderer.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = SpaceTimeSortedTileHalfFusedRenderer.h; sourceTree = "<group>"; };
+		0BDAF4A02320CA6707922148 /* ReorderedTileState.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = ReorderedTileState.h; sourceTree = "<group>"; };
+		0C136175FBB6FD4046E3690E /* SpaceTimeReorderedImageState.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = SpaceTimeReorderedImageState.h; sourceTree = "<group>"; };
+		0DC08795A62CE31639DA95CC /* Cocoa.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Cocoa.framework; path = Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.0.sdk/System/Library/Frameworks/Cocoa.framework; sourceTree = DEVELOPER_DIR; };
+		0F808DBD4E7ACAC64723E1E1 /* GaussianViewerApp.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = GaussianViewerApp.swift; sourceTree = "<group>"; };
+		11BCAC5959E1831B200F04F3 /* haar3D.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = haar3D.h; sourceTree = "<group>"; };
+		14FE92DD8E927556DA6B79CD /* haar3D.cpp */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.cpp.cpp; path = haar3D.cpp; sourceTree = "<group>"; };
+		156C87ABDDFE83830946E0A9 /* GStreamer.entitlements */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.entitlements; path = GStreamer.entitlements; sourceTree = "<group>"; };
+		176B528DDC21B1EFE39377DB /* RahtDecoder.cpp */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.cpp.cpp; path = RahtDecoder.cpp; sourceTree = "<group>"; };
+		179E25BF7713CFC854DEC030 /* MetalContext.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = MetalContext.h; sourceTree = "<group>"; };
+		1A6C46E55B8115DD80B710DC /* coreml_mlmodel.mlmodel */ = {isa = PBXFileReference; includeInIndex = 1; name = coreml_mlmodel.mlmodel; path = gsdata/stgs/coreml_mlmodel.mlmodel; sourceTree = "<group>"; };
+		1C5677518C64AA7A6A04CC53 /* RahtDecoder.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = RahtDecoder.h; sourceTree = "<group>"; };
+		1DCC169B036219B5916C15DB /* SpaceTimeSortedTileHalfRenderer.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = SpaceTimeSortedTileHalfRenderer.h; sourceTree = "<group>"; };
+		1F5ED78020B34B662AC38F04 /* ViewerContentView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = ViewerContentView.swift; sourceTree = "<group>"; };
+		210CDB15FC088F81B06B780D /* SpaceTimeSortedTileFusedRenderer.mm */ = {isa = PBXFileReference; includeInIndex = 1; path = SpaceTimeSortedTileFusedRenderer.mm; sourceTree = "<group>"; };
+		255F42EC8D072C7BBE89FD8F /* SpaceTimeImageState.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = SpaceTimeImageState.h; sourceTree = "<group>"; };
+		2E5F37C27DF557115C476262 /* TileRenderer.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = TileRenderer.h; sourceTree = "<group>"; };
+		324E2EEF504EC65E52A3E292 /* MemoryBlock.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = MemoryBlock.h; sourceTree = "<group>"; };
+		335ECA69DC20BA4DDDB90C5E /* MetalView.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = MetalView.h; sourceTree = "<group>"; };
+		367DB116432A5CAD465FC7DD /* SpaceTimeSortedTileFusedRenderer.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = SpaceTimeSortedTileFusedRenderer.h; sourceTree = "<group>"; };
+		3A6D15EA21A3209932D1E765 /* Camera.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = Camera.h; sourceTree = "<group>"; };
+		3EE53C930377400D688EB4B9 /* Rasterizer.mm */ = {isa = PBXFileReference; includeInIndex = 1; path = Rasterizer.mm; sourceTree = "<group>"; };
+		440DDB54D4F31DC717E8E935 /* OCLRadixSort_Metal.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = OCLRadixSort_Metal.h; sourceTree = "<group>"; };
+		549786B4D5328937A4E43B38 /* ShaderTypes.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = ShaderTypes.h; sourceTree = "<group>"; };
+		59E5B5A69D48CCF944E9BB64 /* SpaceTimeGaussianScene.cpp */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.cpp.cpp; path = SpaceTimeGaussianScene.cpp; sourceTree = "<group>"; };
+		59F841ED7029A8664F5EDEFA /* happly.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = happly.h; sourceTree = "<group>"; };
+		66F290685FEC2701DC6B5D67 /* GaussianAttributes.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = GaussianAttributes.h; sourceTree = "<group>"; };
+		743C6414658A64AF105D1328 /* config.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = config.h; sourceTree = "<group>"; };
+		751575362846870329AE8463 /* SpaceTimeSortedTileHalfFusedRenderer.mm */ = {isa = PBXFileReference; includeInIndex = 1; path = SpaceTimeSortedTileHalfFusedRenderer.mm; sourceTree = "<group>"; };
+		791EF8144E6B2DBCB3B85E38 /* GaussianModel.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = GaussianModel.h; sourceTree = "<group>"; };
+		7E6EE6AA20CBE098BA431DA7 /* SpaceTimeTileRenderer.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = SpaceTimeTileRenderer.h; sourceTree = "<group>"; };
+		7E819BE0EF48D44F148FDBFA /* MetalContext.mm */ = {isa = PBXFileReference; includeInIndex = 1; path = MetalContext.mm; sourceTree = "<group>"; };
+		82056184B26E58D42AA5BA95 /* GaussianModel.cpp */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.cpp.cpp; path = GaussianModel.cpp; sourceTree = "<group>"; };
+		84AD85FEF9D2B1696FDCCFBF /* fixedpoint.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = fixedpoint.h; sourceTree = "<group>"; };
+		877629455D9BF564AEFDB440 /* Preview Assets.xcassets */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = folder.assetcatalog; path = "Preview Assets.xcassets"; sourceTree = "<group>"; };
+		92715853A2A3AEAC56F4EF66 /* ImageState.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = ImageState.h; sourceTree = "<group>"; };
+		9436428A63B992ED47F378AC /* RlgrHandler.cpp */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.cpp.cpp; path = RlgrHandler.cpp; sourceTree = "<group>"; };
+		98BFDFC37CC40095F24CC5A3 /* RenderState.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = RenderState.h; sourceTree = "<group>"; };
+		9F3E3EB59AE67BD82A33C6A1 /* gsdata */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = folder; path = gsdata; sourceTree = "<group>"; };
+		A0D3F6CA8BA49BD2B47B4C14 /* TileRenderer.mm */ = {isa = PBXFileReference; includeInIndex = 1; path = TileRenderer.mm; sourceTree = "<group>"; };
+		A65CEE8A7DCC41FF7C713B40 /* ParallelBinning.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = ParallelBinning.h; sourceTree = "<group>"; };
+		ACE09300C922A724C27FDC1B /* GrootRahtHandler.cpp */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.cpp.cpp; path = GrootRahtHandler.cpp; sourceTree = "<group>"; };
+		AF30231B43A22C005CE51DFA /* OCLRadixSort_Metal.metal */ = {isa = PBXFileReference; includeInIndex = 1; path = OCLRadixSort_Metal.metal; sourceTree = "<group>"; };
+		B073B403DCED04031C4D7358 /* GaussianScene.cpp */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.cpp.cpp; path = GaussianScene.cpp; sourceTree = "<group>"; };
+		B2408EE7F3F0CB884169981B /* BaseRenderer.mm */ = {isa = PBXFileReference; includeInIndex = 1; path = BaseRenderer.mm; sourceTree = "<group>"; };
+		B459180EEF58F36DBFBE427D /* SpaceTimeGaussianScene.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = SpaceTimeGaussianScene.h; sourceTree = "<group>"; };
+		B8103267AB4B0EBBB7C3F49E /* fixedpoint.cpp */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.cpp.cpp; path = fixedpoint.cpp; sourceTree = "<group>"; };
+		B9D493F2D522D0935CAD0D6E /* RlgrHandler.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = RlgrHandler.h; sourceTree = "<group>"; };
+		BF755FDC28744D92222B1071 /* SortedTileRenderer.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = SortedTileRenderer.h; sourceTree = "<group>"; };
+		BFCCC1EC46BE539867DB9B1A /* MemoryDeviceType.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = MemoryDeviceType.h; sourceTree = "<group>"; };
+		C152ECA7F0963765239B6273 /* ReorderedBinningState.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = ReorderedBinningState.h; sourceTree = "<group>"; };
+		C2BDF96D695E2496CCCBC275 /* GaussianScene.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = GaussianScene.h; sourceTree = "<group>"; };
+		CDF68794C2487D5028CB0441 /* MetalView.mm */ = {isa = PBXFileReference; includeInIndex = 1; path = MetalView.mm; sourceTree = "<group>"; };
+		D40799413269B7F9EC8DF277 /* GStreamer.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = GStreamer.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		D7C72699274452C60B9BB294 /* Assets.xcassets */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		DB6BFA84CA63E1301F2975C5 /* SpaceTimeSortedTileRenderer.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = SpaceTimeSortedTileRenderer.h; sourceTree = "<group>"; };
+		DC862D53048A473641CFB25F /* GrootDecoder.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = GrootDecoder.h; sourceTree = "<group>"; };
+		E2A52862EB4C6D8B0B660AB2 /* BaseRenderer.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = BaseRenderer.h; sourceTree = "<group>"; };
+		E701B8970F9E51E440AE9FA7 /* Shaders.metal */ = {isa = PBXFileReference; includeInIndex = 1; path = Shaders.metal; sourceTree = "<group>"; };
+		E7E7BA991C849F50A53CA7C4 /* ReorderedImageState.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = ReorderedImageState.h; sourceTree = "<group>"; };
+		E8F744E559FA0C69E3FBD2DB /* GrootRahtHandler.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = GrootRahtHandler.h; sourceTree = "<group>"; };
+		EAEF7E4FC85DC9928BC642AC /* auxiliary.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = auxiliary.h; sourceTree = "<group>"; };
+		F2B46A7C179F2C8023449128 /* SpaceTimeTileRenderer.mm */ = {isa = PBXFileReference; includeInIndex = 1; path = SpaceTimeTileRenderer.mm; sourceTree = "<group>"; };
+		F3D21B1DECCEFFBD72106FA4 /* CompressionCommons.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = CompressionCommons.h; sourceTree = "<group>"; };
+		F4A867E7EF9FD964BFD8CEC0 /* GeomState.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = GeomState.h; sourceTree = "<group>"; };
+		F4B08B298489944F92FEBD57 /* SpaceTimeSortedTileRenderer.mm */ = {isa = PBXFileReference; includeInIndex = 1; path = SpaceTimeSortedTileRenderer.mm; sourceTree = "<group>"; };
+		F5E09AEF5FF98B66282A1718 /* SpaceTimeGeomState.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = SpaceTimeGeomState.h; sourceTree = "<group>"; };
+		F7AEB8D5A4A064C64CCDE660 /* BinningState.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = BinningState.h; sourceTree = "<group>"; };
+		FB4858316ADED8BC86C88E9A /* SpaceTimeSortedTileHalfRenderer.mm */ = {isa = PBXFileReference; includeInIndex = 1; path = SpaceTimeSortedTileHalfRenderer.mm; sourceTree = "<group>"; };
+		FBAE7D67941BF02D0FE7AD42 /* GStreamer-Bridging-Header.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "GStreamer-Bridging-Header.h"; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		C68177CE7AC4486A444AF6E6 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		29F5A8C30CA2FC08609233CE /* OS X */ = {
+			isa = PBXGroup;
+			children = (
+				0DC08795A62CE31639DA95CC /* Cocoa.framework */,
+			);
+			name = "OS X";
+			sourceTree = "<group>";
+		};
+		2A54C2ED977A8038238338FD /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				29F5A8C30CA2FC08609233CE /* OS X */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		41E9A6677950F22C72EF89B8 /* Preview Content */ = {
+			isa = PBXGroup;
+			children = (
+				877629455D9BF564AEFDB440 /* Preview Assets.xcassets */,
+			);
+			name = "Preview Content";
+			path = "Preview Content";
+			sourceTree = "<group>";
+		};
+		5224156B888BA73DFDDCAEEC /* RadixSort */ = {
+			isa = PBXGroup;
+			children = (
+				440DDB54D4F31DC717E8E935 /* OCLRadixSort_Metal.h */,
+				AF30231B43A22C005CE51DFA /* OCLRadixSort_Metal.metal */,
+			);
+			name = RadixSort;
+			path = RadixSort;
+			sourceTree = "<group>";
+		};
+		681E4705EC435BC3C7663A19 = {
+			isa = PBXGroup;
+			children = (
+				817A3B5F749F4F8F6D02496D /* Products */,
+				2A54C2ED977A8038238338FD /* Frameworks */,
+				76F25893E7FDA8E4F7051997 /* GStreamer */,
+			);
+			sourceTree = "<group>";
+		};
+		76F25893E7FDA8E4F7051997 /* GStreamer */ = {
+			isa = PBXGroup;
+			children = (
+				D7C72699274452C60B9BB294 /* Assets.xcassets */,
+				F7AEB8D5A4A064C64CCDE660 /* BinningState.h */,
+				3A6D15EA21A3209932D1E765 /* Camera.h */,
+				06245977AADE3793CC8A0C84 /* Camera.mm */,
+				901D1C5EB9C903AE6228B607 /* Compression */,
+				FBAE7D67941BF02D0FE7AD42 /* GStreamer-Bridging-Header.h */,
+				156C87ABDDFE83830946E0A9 /* GStreamer.entitlements */,
+				66F290685FEC2701DC6B5D67 /* GaussianAttributes.h */,
+				82056184B26E58D42AA5BA95 /* GaussianModel.cpp */,
+				791EF8144E6B2DBCB3B85E38 /* GaussianModel.h */,
+				B073B403DCED04031C4D7358 /* GaussianScene.cpp */,
+				C2BDF96D695E2496CCCBC275 /* GaussianScene.h */,
+				0F808DBD4E7ACAC64723E1E1 /* GaussianViewerApp.swift */,
+				F4A867E7EF9FD964BFD8CEC0 /* GeomState.h */,
+				92715853A2A3AEAC56F4EF66 /* ImageState.h */,
+				335ECA69DC20BA4DDDB90C5E /* MetalView.h */,
+				CDF68794C2487D5028CB0441 /* MetalView.mm */,
+				41E9A6677950F22C72EF89B8 /* Preview Content */,
+				5224156B888BA73DFDDCAEEC /* RadixSort */,
+				98BFDFC37CC40095F24CC5A3 /* RenderState.h */,
+				967E4F80EA5084BA6B4F1DB1 /* Renderer */,
+				C152ECA7F0963765239B6273 /* ReorderedBinningState.h */,
+				E7E7BA991C849F50A53CA7C4 /* ReorderedImageState.h */,
+				0BDAF4A02320CA6707922148 /* ReorderedTileState.h */,
+				549786B4D5328937A4E43B38 /* ShaderTypes.h */,
+				E701B8970F9E51E440AE9FA7 /* Shaders.metal */,
+				59E5B5A69D48CCF944E9BB64 /* SpaceTimeGaussianScene.cpp */,
+				B459180EEF58F36DBFBE427D /* SpaceTimeGaussianScene.h */,
+				F5E09AEF5FF98B66282A1718 /* SpaceTimeGeomState.h */,
+				255F42EC8D072C7BBE89FD8F /* SpaceTimeImageState.h */,
+				0C136175FBB6FD4046E3690E /* SpaceTimeReorderedImageState.h */,
+				CBB2D16EA362B24CA202B00B /* Utils */,
+				1F5ED78020B34B662AC38F04 /* ViewerContentView.swift */,
+				EAEF7E4FC85DC9928BC642AC /* auxiliary.h */,
+				743C6414658A64AF105D1328 /* config.h */,
+				9F3E3EB59AE67BD82A33C6A1 /* gsdata */,
+				1A6C46E55B8115DD80B710DC /* coreml_mlmodel.mlmodel */,
+			);
+			name = GStreamer;
+			path = GStreamer;
+			sourceTree = "<group>";
+		};
+		817A3B5F749F4F8F6D02496D /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				D40799413269B7F9EC8DF277 /* GStreamer.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		901D1C5EB9C903AE6228B607 /* Compression */ = {
+			isa = PBXGroup;
+			children = (
+				F3D21B1DECCEFFBD72106FA4 /* CompressionCommons.h */,
+				031E50E79124001201E404FA /* GrootDecoder.cpp */,
+				DC862D53048A473641CFB25F /* GrootDecoder.h */,
+				ACE09300C922A724C27FDC1B /* GrootRahtHandler.cpp */,
+				E8F744E559FA0C69E3FBD2DB /* GrootRahtHandler.h */,
+				176B528DDC21B1EFE39377DB /* RahtDecoder.cpp */,
+				1C5677518C64AA7A6A04CC53 /* RahtDecoder.h */,
+				9436428A63B992ED47F378AC /* RlgrHandler.cpp */,
+				B9D493F2D522D0935CAD0D6E /* RlgrHandler.h */,
+				B8103267AB4B0EBBB7C3F49E /* fixedpoint.cpp */,
+				84AD85FEF9D2B1696FDCCFBF /* fixedpoint.h */,
+				14FE92DD8E927556DA6B79CD /* haar3D.cpp */,
+				11BCAC5959E1831B200F04F3 /* haar3D.h */,
+			);
+			name = Compression;
+			path = Compression;
+			sourceTree = "<group>";
+		};
+		967E4F80EA5084BA6B4F1DB1 /* Renderer */ = {
+			isa = PBXGroup;
+			children = (
+				E2A52862EB4C6D8B0B660AB2 /* BaseRenderer.h */,
+				B2408EE7F3F0CB884169981B /* BaseRenderer.mm */,
+				0515A271D347C708ECFD25F0 /* Rasterizer.h */,
+				3EE53C930377400D688EB4B9 /* Rasterizer.mm */,
+				BF755FDC28744D92222B1071 /* SortedTileRenderer.h */,
+				016C1958569E0C5C5AAEC8FD /* SortedTileRenderer.mm */,
+				367DB116432A5CAD465FC7DD /* SpaceTimeSortedTileFusedRenderer.h */,
+				210CDB15FC088F81B06B780D /* SpaceTimeSortedTileFusedRenderer.mm */,
+				0941CFF02BEEFAD4685CBFE4 /* SpaceTimeSortedTileHalfFusedRenderer.h */,
+				751575362846870329AE8463 /* SpaceTimeSortedTileHalfFusedRenderer.mm */,
+				1DCC169B036219B5916C15DB /* SpaceTimeSortedTileHalfRenderer.h */,
+				FB4858316ADED8BC86C88E9A /* SpaceTimeSortedTileHalfRenderer.mm */,
+				DB6BFA84CA63E1301F2975C5 /* SpaceTimeSortedTileRenderer.h */,
+				F4B08B298489944F92FEBD57 /* SpaceTimeSortedTileRenderer.mm */,
+				7E6EE6AA20CBE098BA431DA7 /* SpaceTimeTileRenderer.h */,
+				F2B46A7C179F2C8023449128 /* SpaceTimeTileRenderer.mm */,
+				2E5F37C27DF557115C476262 /* TileRenderer.h */,
+				A0D3F6CA8BA49BD2B47B4C14 /* TileRenderer.mm */,
+			);
+			name = Renderer;
+			path = Renderer;
+			sourceTree = "<group>";
+		};
+		CBB2D16EA362B24CA202B00B /* Utils */ = {
+			isa = PBXGroup;
+			children = (
+				324E2EEF504EC65E52A3E292 /* MemoryBlock.h */,
+				BFCCC1EC46BE539867DB9B1A /* MemoryDeviceType.h */,
+				179E25BF7713CFC854DEC030 /* MetalContext.h */,
+				7E819BE0EF48D44F148FDBFA /* MetalContext.mm */,
+				A65CEE8A7DCC41FF7C713B40 /* ParallelBinning.h */,
+				59F841ED7029A8664F5EDEFA /* happly.h */,
+			);
+			name = Utils;
+			path = Utils;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		CC5C1199B27A7AB0817BA409 /* GStreamer */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 139851E02D947E68EFEC72E2 /* Build configuration list for PBXNativeTarget "GStreamer" */;
+			buildPhases = (
+				B311926D021C4FBC7AEE04E8 /* Sources */,
+				C68177CE7AC4486A444AF6E6 /* Frameworks */,
+				3C031060CBE2F3357ADD7052 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = GStreamer;
+			productName = GStreamer;
+			productReference = D40799413269B7F9EC8DF277 /* GStreamer.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		AD1801A195A767F1E8BAE27A /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				LastSwiftUpdateCheck = 1600;
+				LastUpgradeCheck = 1600;
+			};
+			buildConfigurationList = 8B852CCAFA84E34AC6809BE0 /* Build configuration list for PBXProject "GStreamer" */;
+			compatibilityVersion = "Xcode 3.2";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 681E4705EC435BC3C7663A19;
+			minimizedProjectReferenceProxies = 0;
+			preferredProjectObjectVersion = 100;
+			productRefGroup = 817A3B5F749F4F8F6D02496D /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				CC5C1199B27A7AB0817BA409 /* GStreamer */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		3C031060CBE2F3357ADD7052 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				61059771D4143C47B4FC949B /* Assets.xcassets in Resources */,
+				8ABB7133B177825F8359C63C /* Preview Assets.xcassets in Resources */,
+				245DB418DCA8D8C178DF0772 /* gsdata in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		B311926D021C4FBC7AEE04E8 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				E8DC4115161EC93222B90E34 /* Camera.mm in Sources */,
+				8A83E1BCDADF5A49F025D58E /* GrootDecoder.cpp in Sources */,
+				2F4C55F455586B4753920888 /* GrootRahtHandler.cpp in Sources */,
+				7302160794E5F0A6F8363BB4 /* RahtDecoder.cpp in Sources */,
+				5C076BB3679C58CC330ED89F /* RlgrHandler.cpp in Sources */,
+				375EF4ACEB3B0C7804C05A36 /* fixedpoint.cpp in Sources */,
+				78F4ED74BD95614B8E2CD8D6 /* haar3D.cpp in Sources */,
+				707A54CF391F1C3E802669BA /* GaussianModel.cpp in Sources */,
+				4C115697CB0766C2D19B1534 /* GaussianScene.cpp in Sources */,
+				E32AAE3C6A45BC4C5298211E /* GaussianViewerApp.swift in Sources */,
+				6C8DC6D8967AAF1ABF5B005C /* MetalView.mm in Sources */,
+				43C68C0ECA70D5D6BCFFF9A0 /* OCLRadixSort_Metal.metal in Sources */,
+				437B743C00A0C8E2F412C574 /* BaseRenderer.mm in Sources */,
+				4A8DE29910CAC47C6B8600E7 /* Rasterizer.mm in Sources */,
+				69606A969CE63DD3AE0B4703 /* SortedTileRenderer.mm in Sources */,
+				DC773493C41E7C44820E2787 /* SpaceTimeSortedTileFusedRenderer.mm in Sources */,
+				D9090459B939C669F1CD1D74 /* SpaceTimeSortedTileHalfFusedRenderer.mm in Sources */,
+				5370F85F29E2DD16B496F1E0 /* SpaceTimeSortedTileHalfRenderer.mm in Sources */,
+				740B0782AAAE9CA89226BC2B /* SpaceTimeSortedTileRenderer.mm in Sources */,
+				6E2DECD01F7DCAD2140F3530 /* SpaceTimeTileRenderer.mm in Sources */,
+				EB7AA848ACF5587461D75D7D /* TileRenderer.mm in Sources */,
+				C7A080D1D30F4F11042C3E09 /* Shaders.metal in Sources */,
+				D63B5B3EA49CA59CE1EB6334 /* SpaceTimeGaussianScene.cpp in Sources */,
+				8363C1F9452531EFB02871DD /* MetalContext.mm in Sources */,
+				E082E530B2D8AF8762E613E4 /* ViewerContentView.swift in Sources */,
+				B9A75EE999FFD01694D79D32 /* coreml_mlmodel.mlmodel in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		433E39D893133B78D24D16CA /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.1;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		7F4698CF90A89E1CF05B02E4 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = GStreamer/GStreamer.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"GStreamer/Preview Content\"";
+				DEVELOPMENT_TEAM = "";
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/../Frameworks";
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.GStreamer;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx xros xrsimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_OBJC_BRIDGING_HEADER = "GStreamer/GStreamer-Bridging-Header.h";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2,7";
+			};
+			name = Release;
+		};
+		BD33DB82018CBEBED1F3A728 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = GStreamer/GStreamer.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"GStreamer/Preview Content\"";
+				DEVELOPMENT_TEAM = "";
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/../Frameworks";
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.GStreamer;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx xros xrsimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_OBJC_BRIDGING_HEADER = "GStreamer/GStreamer-Bridging-Header.h";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2,7";
+			};
+			name = Debug;
+		};
+		CBBA6A89C3A28A06D148C96E /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.1;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		139851E02D947E68EFEC72E2 /* Build configuration list for PBXNativeTarget "GStreamer" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				7F4698CF90A89E1CF05B02E4 /* Release */,
+				BD33DB82018CBEBED1F3A728 /* Debug */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		8B852CCAFA84E34AC6809BE0 /* Build configuration list for PBXProject "GStreamer" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				433E39D893133B78D24D16CA /* Debug */,
+				CBBA6A89C3A28A06D148C96E /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = AD1801A195A767F1E8BAE27A /* Project object */;
+}

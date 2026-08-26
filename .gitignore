@@ -1,0 +1,11 @@
+.DS_Store
+xcuserdata/
+build/
+DerivedData/
+
+# Datasets are large (~380MB) and distributed separately — see README.
+# Only the tiny CoreML model stub is committed (it is a compiled source).
+GStreamer/gsdata/*
+!GStreamer/gsdata/stgs/
+GStreamer/gsdata/stgs/*
+!GStreamer/gsdata/stgs/coreml_mlmodel.mlmodel
