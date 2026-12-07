@@ -1,6 +1,6 @@
 //
 //  SpaceTimeTileRenderer.h
-//  nerfstreamer-client
+//  GStreamer
 //
 //  Created by Kyungjin Lee on 6/28/24.
 //

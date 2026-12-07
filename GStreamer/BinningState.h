@@ -1,6 +1,6 @@
 //
 //  BinningState.h
-//  nerfstreamer-client
+//  GStreamer
 //
 //  Created by Kyungjin Lee on 6/27/24.
 //

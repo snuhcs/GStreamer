@@ -1,6 +1,6 @@
 //
 //  BaseRenderer.m
-//  nerfstreamer-client
+//  GStreamer
 //
 //  Created by Kyungjin Lee on 6/27/24.
 //
@@ -8,7 +8,7 @@
 #import <simd/simd.h>
 #import <MetalKit/MetalKit.h>
 #import "BaseRenderer.h"
-#import "GaussianScene.h"
+#include <cstdio>
 #import "MetalView.h"
 
 #include <string>

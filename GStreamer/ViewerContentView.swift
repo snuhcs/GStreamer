@@ -1,6 +1,6 @@
 //
 //  ViewerContentView.swift
-//  gaussian-viewer
+//  GStreamer
 //
 //  Three-screen benchmark flow:
 //    1. selection — pick Standard Gaussian Splatting or GStreamer (nothing renders)

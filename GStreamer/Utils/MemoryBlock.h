@@ -1,6 +1,6 @@
 //
 //  MemoryBlock.h
-//  nerfstreamer-client
+//  GStreamer
 //
 //  Created by Kyungjin Lee on 6/23/24.
 //

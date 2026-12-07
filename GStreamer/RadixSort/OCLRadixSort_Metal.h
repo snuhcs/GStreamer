@@ -1,6 +1,6 @@
 //
 //  OCLRadixSort_Metal.h
-//  nerf-benchmark
+//  GStreamer
 //
 //  Created by Hyunwoo Jung on 5/7/24.
 //

@@ -1,6 +1,6 @@
 //
 //  GaussianViewerApp.swift
-//  gaussian-viewer
+//  GStreamer
 //
 //  Mode-switching viewer: baseline tile renderer vs half-fused renderer.
 //
